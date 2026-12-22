@@ -1,4 +1,4 @@
-import { categories } from "./../data/categorries";
+import { categories } from "../data/categories";
 // 분야 하나의 모양: 주소에 쓰이는 id와 화면에 보이는 이름
 export type Category = {
   id: string;
